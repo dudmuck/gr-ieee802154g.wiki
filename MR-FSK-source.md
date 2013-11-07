@@ -11,7 +11,7 @@ Length of preamble in octets
 ### Fec_en:
 Specifies if packet is uncoded or NRNSC encoded.  Encoding applies to PHR+PSDU.
 
-SFD=0x6f4e. Uncoded SFD=0x90fd.
+SFD=0x6f4e. Uncoded SFD=0x904e.
 ### Dw:
 Specifies if PN9 data whitening is applied to PSDU  (PSDU is all that is after PHR)
 ### Crc16:
