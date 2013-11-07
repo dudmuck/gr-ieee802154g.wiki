@@ -1,5 +1,4 @@
 # IEEE 802.15.4g MR-FSK for GNU-RADIO
-**--> documentation currently in-progress <--**
 
 Allows you to use GNU-RADIO to transmit and receive 802.15.4g MR-FSK packets.
 
@@ -15,6 +14,9 @@ enables transmitter during packet
 required for demodulation of FSK packets
 ### [MR-FSK packet sink](wiki/mrfsk_pkt_sink)
 decode packets, show output on `stdout`
+***
+## Bit rates:
+bit rate is locked to sample rate and samples_per_symbol, see [table](wiki/bitrates)
 ***
 ## Available Hardware:
 see [here](http://www.taylorkillian.com/2013/08/sdr-showdown-hackrf-vs-bladerf-vs-usrp.html) for a comparison of choices.
