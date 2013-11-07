@@ -9,10 +9,12 @@ This block allows the packet encoder to enable/disable the transmitter output po
 ***
 ## Parameters:
 ### Gain:
-This adjusts the output power.
+This adjusts the output power. This is same as constant parameter of multiply const block.
 
 Normally 1.0 can be used, except when modulator sensitivity is approx >= 0.8 care should be taken in preventing overdrive of radio sink hardware. If modulation distortion is observed, level should be reduced using a GUI slider.
 ### Steps:
 Abruptly changing power in a single step can produce broadband splatter, described at http://en.wikipedia.org/wiki/Pulse_shaping
 
 Simple incremental ramping is sufficient to prevent splatter during enable/disable of power.
+***
+This block only operates on complex input and output type.
