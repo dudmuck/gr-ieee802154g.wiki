@@ -15,5 +15,7 @@ The output of this block is intended to drive the binary slicer block, which wou
 
 The bit rate is fixed to the sample rate: `bitrate = sample_rate / samples_per_symbol`
 
+Preamble detector is useful in range of 4 to 32 for samples_per_symbol.
+
 This preamble detector currently does not attempt to correct for bit rate errors.
 802.15.4g specifies bit rate accuracy of 300ppm.
