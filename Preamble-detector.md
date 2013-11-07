@@ -1,6 +1,6 @@
 [[pre_det.png]]
 
-This block detects the preamble, which is always at start of packet.
+This block detects the preamble, which is always at start of packet.  It is specific to 2-(G)FSK, but not requiring 802.15.4g.
 
 Correct functioning is essential for error-free packet reception.
 
