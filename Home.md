@@ -11,7 +11,7 @@ See some [example](https://github.com/dudmuck/gr-ieee802154g/tree/master/example
 generates packets
 ### [PA RAMP](wiki/PARAMP)
 enables transmitter during packet
-### [2-(G)FSK preamble detector](wiki/preamble_detector)
+### [2-(G)FSK preamble detector](wiki/Preamble-detector)
 required for demodulation of FSK packets
 ### [MR-FSK packet sink](wiki/mrfsk_pkt_sink)
 decode packets, show output on `stdout`
