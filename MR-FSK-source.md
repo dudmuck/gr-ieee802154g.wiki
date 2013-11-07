@@ -26,3 +26,5 @@ Some PHY tests require different types of payload.
 * crc test: the payload 0x400056 as described in standard, used to validate CRC calculation.
 * PN9: PSDU contains the PN9 LFSR output.  Shouldn't be used with whitening enabled, or have all zero payload.
 * PN9 forever: For some RF tests. Transmits continuously LFSR output until program terminated.
+***
+[[pn9_fft.png]]
