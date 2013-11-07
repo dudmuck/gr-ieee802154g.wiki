@@ -2,8 +2,11 @@
 **--> documentation currently in-progress <--**
 
 Allows you to use GNU-RADIO to transmit and receive 802.15.4g MR-FSK packets.
-## included modules
-### MR-FSK source
+
+Primary purpose is for pretest of PHY conformance or PHY interoperability, or packet error diagnostics, experimentation.  
+***
+## Included Modules
+### [[MR-FSK source]]
 generates packets
 ### PA RAMP
 enables transmitter during packet
@@ -12,6 +15,7 @@ required for demodulation of FSK packets
 ### MR-FSK packet sink
 decode packets
 ***
-## available hardware
+## Available Hardware
 see [here](http://www.taylorkillian.com/2013/08/sdr-showdown-hackrf-vs-bladerf-vs-usrp.html) for a comparison of choices.
-![](https://raw.github.com/dudmuck/gr-ieee802154g.wiki/master/cc1200_50kbps.png)
+***
+[[cc1200_50kbps.png|frame|alt=reception of CC1200]]
