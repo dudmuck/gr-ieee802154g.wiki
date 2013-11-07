@@ -5,17 +5,17 @@ Allows you to use GNU-RADIO to transmit and receive 802.15.4g MR-FSK packets.
 
 Primary purpose is for pretest of PHY conformance or PHY interoperability, or packet error diagnostics, experimentation.  
 ***
-## Included Modules
+## Included Modules:
 ### [[MR-FSK source]]
 generates packets
-### PA RAMP
+### [PA RAMP](PA_RAMP)
 enables transmitter during packet
-### 2-(G)FSK preamble detector
+### [2-(G)FSK preamble detector](preamble_detector)
 required for demodulation of FSK packets
-### MR-FSK packet sink
-decode packets
+### [MR-FSK packet sink](mrfsk_pkt_sink)
+decode packets, show output on `stdout`
 ***
-## Available Hardware
+## Available Hardware:
 see [here](http://www.taylorkillian.com/2013/08/sdr-showdown-hackrf-vs-bladerf-vs-usrp.html) for a comparison of choices.
 ***
 [[cc1200_50kbps.png|frame|alt=reception of CC1200]]
