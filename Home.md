@@ -9,7 +9,7 @@ See some [example](https://github.com/dudmuck/gr-ieee802154g/tree/master/example
 ## Included Modules:
 ### [[MR-FSK source]]
 generates packets
-### [PA RAMP](wiki/PARAMP)
+### [PA Ramp](wiki/PARAMP)
 enables transmitter during packet
 ### [2-(G)FSK preamble detector](wiki/Preamble-detector)
 required for demodulation of FSK packets
