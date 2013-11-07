@@ -8,7 +8,7 @@ Primary purpose is for pretest of PHY conformance or PHY interoperability, or pa
 ## Included Modules:
 ### [[MR-FSK source]]
 generates packets
-### [PA RAMP](PA_RAMP)
+### [PA RAMP](PARAMP)
 enables transmitter during packet
 ### [2-(G)FSK preamble detector](preamble_detector)
 required for demodulation of FSK packets
