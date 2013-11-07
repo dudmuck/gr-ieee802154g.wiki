@@ -1,5 +1,4 @@
 
-
 Example configurations:
 
 |  desired bitrate  | sample rate | samples per symbol  | modulator sensitivity h=1 | h=0.5 |
@@ -11,6 +10,12 @@ Example configurations:
 | 50kbps            |    800k     |     16              |  0.2 | n/a |
 | 50kbps            |    1000k    |     20              |  0.15 | n/a |
 | 50kbps            |    1.6M     |     32              |  0.15 | n/a |
+| 100kbps           |    400k     |     4               |  0.8 | 0.4 |
+| 100kbps           |    800k     |     8               |  0.4 | 0.2 |
+| 100kbps           |    1000k    |     10              |  0.312 | 0.156 |
+| 100kbps           |    1.6M     |     16              |  0.2 | 0.1 |
+| 100kbps           |    2.0M     |     20              |  0.156 | 0.078 |
+| 100kbps           |    3.2M     |     32              |  todo | todo |
 
 Modulator sensitivity is only concern for transmitter deviation.
 `h` is modulation index, the ratio of (FM) frequency deviation to bit rate.
