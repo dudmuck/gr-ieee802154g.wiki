@@ -29,4 +29,19 @@ Different combinations of sample rate and samples per symbol is given because di
 
 Because bit rate is fixed to sample rate, its critical to ensure that the desired clock rate is actually selected on hardware, especially with older hardware without PLL clocking.
 
-When using modulator sensitivty >= 0.8, take care of drive level into radio sink device (IQ baseband complex).
+When using modulator sensitivity >= 0.8, take care of drive level into radio sink device (IQ baseband complex).
+***
+This following table for 300kbps is for (older) hardware **not** capable of 1.2Msps, 1.5Msps, 1.8Msps etc, resampler is used.
+
+|  desired bitrate  | sample rate | samples per symbol  | modulator sensitivity h=0.5 | resampler RX |
+| ----------------- |:-----------:|:-------------------:| ---------------------------:|:----:|
+| 300kbps           |    1.6M     |      4              |          0.385              | interp:6 decim:8  |
+| 300kbps           |    2.0M     |      5              |          0.2               | interp:6 decim:5|
+| 300kbps           |    3.2M     |      10              |          0.16               | interp:15 decim:16 |
+| 300kbps           |    4.0M     |      12              |          0.13               | interp:10 decim:9 |
+Rational resampler can be used if hardware sample rate wont achieve desired bit rate.
+
+RX example is when hardware is sampling at 1.6Msps, but 1.2Msps is desired but cannot be precisely achieved.
+Rational resampler is configured interpolator to 6 go up to 9.6Msps, and then decimate 8 to 1.2Msps, the sps=4 gives 300kbps.
+
+For transmit the interpolator value is swapped with decimator.
