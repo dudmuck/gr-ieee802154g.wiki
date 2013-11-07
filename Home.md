@@ -12,3 +12,4 @@ decode packets
 
 ## available hardware
 see [here](http://www.taylorkillian.com/2013/08/sdr-showdown-hackrf-vs-bladerf-vs-usrp.html) for a comparison of choices.
+![](https://raw.github.com/dudmuck/gr-ieee802154g.wiki/master/cc1200_50kbps.png)
