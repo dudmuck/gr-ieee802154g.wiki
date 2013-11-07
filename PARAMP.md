@@ -1,6 +1,6 @@
 [[pa_ramp.png]]
 
-2-(G)FSK radios are usually simplex, meaning they only transmit energy when there is information to send.
+2-(G)FSK radios are usually simplex, meaning they only transmit energy when there is information to send, because devices are sharing a single radio channel.
 
 Modulators in GNU-RADIO transmit continuously.
 
