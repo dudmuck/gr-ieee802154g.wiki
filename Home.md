@@ -1,2 +1,14 @@
-Welcome to the gr-ieee802154g wiki!
-https://github.com/dudmuck/gr-ieee802154g/wiki/main-page
+# IEEE 802.15.4g MR-FSK for GNU-RADIO
+Allows you to use GNU-RADIO to transmit and receive 802.15.4g MR-FSK packets.
+## included modules
+### MR-FSK source
+generates packets
+### PA RAMP
+enables transmitter during packet
+### 2-(G)FSK preamble detector
+required for demodulation of FSK packets
+### MR-FSK packet sink
+decode packets
+
+## available hardware
+see [here](http://www.taylorkillian.com/2013/08/sdr-showdown-hackrf-vs-bladerf-vs-usrp.html) for a comparison of choices.
