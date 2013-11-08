@@ -21,5 +21,7 @@ bit rate is locked to sample rate and samples_per_symbol, see [table](wiki/bitra
 ***
 ## Available Hardware:
 see [here](http://www.taylorkillian.com/2013/08/sdr-showdown-hackrf-vs-bladerf-vs-usrp.html) for a comparison of choices.
+
+Also for hobby use [RTL-SDR](http://sdr.osmocom.org/trac/wiki/rtl-sdr), receive only.
 ***
 [[cc1200_50kbps.png|frame|alt=reception of CC1200]]
