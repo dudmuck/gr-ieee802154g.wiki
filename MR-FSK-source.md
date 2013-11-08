@@ -23,7 +23,7 @@ This is inter-packet delay, the time between packets.  Care must be taken not to
 ### Payload_type:
 Some PHY tests require different types of payload.
 * incrementing byte: first byte of payload 0x00, next 0x01, etc.  bit order needs definition.  Section 5.2 MAC frame formats seems to suggest LSbit first.
-* crc test: the payload 0x400056 as described in standard, used to validate CRC calculation.
+* CRC test: the payload 0x400056 as described in standard, used to validate CRC calculation.  Forces PSDU length to 3 + MFR length
 * PN9: PSDU contains the PN9 LFSR output.  Shouldn't be used with whitening enabled, or have all zero payload.
 * PN9 forever: For some RF tests. Transmits continuously LFSR output until program terminated.
 ***
