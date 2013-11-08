@@ -1,6 +1,6 @@
 # IEEE 802.15.4g MR-FSK for GNU-RADIO
 
-Allows you to use GNU-RADIO to transmit and receive 802.15.4g MR-FSK packets.
+Allows you to use GNU-RADIO to transmit and receive 802.15.4g MR-[FSK](http://en.wikipedia.org/wiki/Gaussian_frequency-shift_keying) packets.
 
 Primary purpose is for pretest of PHY conformance or PHY interoperability, or packet error diagnostics, experimentation.  
 ***
@@ -20,7 +20,7 @@ decode packets, show output on `stdout`
 bit rate is locked to sample rate and samples_per_symbol, see [table](wiki/bitrates)
 ***
 ## Available Hardware:
-see [here](http://www.taylorkillian.com/2013/08/sdr-showdown-hackrf-vs-bladerf-vs-usrp.html) for a comparison of choices.
+See [here](http://www.taylorkillian.com/2013/08/sdr-showdown-hackrf-vs-bladerf-vs-usrp.html) for a comparison of choices.
 
 Also for hobby use [RTL-SDR](http://sdr.osmocom.org/trac/wiki/rtl-sdr), receive only.
 ***
