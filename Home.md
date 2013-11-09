@@ -13,7 +13,7 @@ generates packets
 enables transmitter during packet
 ### [2-(G)FSK preamble detector](wiki/Preamble-detector)
 required for demodulation of FSK packets
-### [MR-FSK packet sink](wiki/mrfsk_pkt_sink)
+### [MR-FSK packet sink](wiki/Mrfsk-pkt-sink)
 decode packets, show output on `stdout`
 ***
 ## Bit rates:
