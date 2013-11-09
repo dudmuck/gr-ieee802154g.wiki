@@ -5,3 +5,8 @@ All configurations are supported: CRC16/CRC32 calculation, PN9 data-whitening en
 Packets are printed on `stdout` from `python/mrfsk_pkt_sink.py`
 
 Packet decoding (ie MAC layer) could be done in C++ framer sink, or from python.
+
+***
+This packet sink cannot be directly connected to the MR-FSK source, even though they have the same byte type I/O.
+
+The packet sink takes in one bit per byte, and the packet source outputs a full 8bits per byte to directly drive modulator.  GNURADIO calls it packed vs unpacked.
