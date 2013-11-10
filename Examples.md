@@ -1,6 +1,6 @@
 ### local_loopback:
-This can be ran without any hardware.
-You can experience zero packet errors in an unrealistic idea situation, or add one of the channel models in gnu-radio, or hardware impairment blocks to observe the effect on packet failures.
+This can be ran without any hardware, you only need your computer.
+You can experience zero packet errors with the transmitter directly connected to demodulator, or add one of the channel models to find out what effect the impairments have on packet errors.
 ### mrfsk_TX:
 Acts as a signal/packet generator for testing other receivers. Frequency offset is shown using multiplier block driven by signal source. Some SDR hardware might show slight interfering signal when operated near the center frequency, due to zero-IF architecture of hardware.   This small interference has not had any effect on packet error rate. 
 ### mrfsk_rx:
