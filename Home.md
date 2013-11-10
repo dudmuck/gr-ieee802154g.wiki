@@ -5,7 +5,7 @@ Allows you to use GNU-RADIO to transmit and receive 802.15.4g MR-[FSK](http://en
 Primary purpose is for pretest of PHY conformance or PHY interoperability, or packet error diagnostics, experimentation.  
 ***
 These modules are used in [GNU Radio Companion](http://gnuradio.org/redmine/projects/gnuradio/wiki/GNURadioCompanion).
-See some [example](https://github.com/dudmuck/gr-ieee802154g/tree/master/examples) GRC files.
+See some [[examples]]
 ## Included Modules:
 ### [[MR-FSK source]]
 generates packets
