@@ -25,7 +25,7 @@ be sure to first have read [[STM32 tools]]
 
 The `..` directory references your project directory in workspace.
 
-* preprocessor defines (for STM32L1xx):
+# preprocessor defines (for STM32L1xx):
     STM32L1XX_MD_PLUS           // for stm32l152rct6
     STM32L1XX_MD                // for stm32l152vbt6
     USE_STDPERIPH_DRIVER
