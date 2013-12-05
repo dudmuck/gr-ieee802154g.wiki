@@ -102,64 +102,50 @@ The '..' is workspace directory, because CWD of toolchain will be the subdirecto
 
     > C language only: uncheck -nostartfiles, or you get undefined reference to _init from __libc_init_array
 
-# openocd installation
+# OpenOCD Installation
 for latest bug fixes, obtain the v0.8.0 release ```git clone git://git.code.sf.net/p/openocd/code openocd-code```
 
 If you want to run openocd as regular user, install udev rules.  See ```contrib/openocd.udev``` in the openocd source tree.
-## eclipse: zylin plugin installation
-only performed once during eclipse installation
 
-use eclipse update site http://opensource.zylin.com/zylincdt as described at http://opensource.zylin.com/embeddedcdt.html
-## openocd use
+## OpenOCD use
 ### running openocd (acts as GDB-server)
-openocd must be ran from the eclipse project directory (current working directory) in order to load the correct .elf file into target flash
+Run from eclipse project directory: ```openocd -f openocd/interface/stlink-v2.cfg -f openocd/target/stm32lx_stlink.cfg```
 
-run from eclipse project directory: <code>openocd -f openocd/interface/stlink-v2.cfg -f openocd/target/stm32lx_stlink.cfg</code>
-### target script for openocd:
-erases and programs flash
-    monitor halt
-    monitor poll
-    
-    monitor flash probe 0
-    #monitor flash protect 0 0 31 off
-    monitor reset halt
-    monitor transport select
-    #monitor flash erase_sector 0 0 31  
-    monitor flash erase_sector 0 0 15
-    monitor flash write_image Debug/<project_name>.elf
-    #monitor flash protect 0 0 31 on
-    mon reset init</code>
-
-Not all, but some devices may require unprotect/protect of flash for programming
-
-You may choose to erase only some of the sectors based upon your program size.
-
-If you do not know the flash bank number or sector range, you can telnet into openocd at port 4444
-
-    $ telnet localhost 4444
-    > reset halt
-    > flash banks
-    #0 : stm32lx.flash (stm32lx) at 0x08000000, size 0x00020000, buswidth 0, chipwidth 0
-    > flash info 0
-    #0 : stm32lx at 0x08000000, size 0x00020000, buswidth 0, chipwidth 0
-            #  0: 0x00000000 (0x1000 4kB) not protected
-            #  1: 0x00001000 (0x1000 4kB) not protected
-            ...
-            # 31: 0x0001f000 (0x1000 4kB) not protected
-    stm32lx - Rev: W
+Run this from a separate terminal window, so you can watch the operation during first debug session.
 
 ## eclipse: debugging using openocd
-in Project Explorer (left side), right click project -> Properties
-*   debugger tab:
+Creation of Debug Configuration
+* Run -> Debug Configurations, or click down arrow on bug icon in eclipse toolbar
 
-    > embedded GDB
+    highlight "GDB Hardware Debugging" on left side
 
-    > GDB debugger: <code>arm-none-eabi-gdb</code>
+    click "New lauch configuration" icon, or right click "GDB Hardware Debugging" -> New
 
-    >  GDB command file: ```gdb/your_target_name.script```, using script as above described
+    * Main tab:
 
-    > Standard/mi2
+        set Project if not already showing (browse button), "C/C++ Application" should then be auto-filled
 
+        near bottom, if not "Using Standard GDB Hardware Debugging Launcher" then Select other to change
+
+    * Debugger tab:
+
+        set GDB command: ```arm-none-eabi-gdb```
+
+        set command set/protocol version: Standard, mi2
+
+        set Port number: ```3333```
+
+    * Startup tab:
+
+        put into Halt text area: ```mon reset halt```
+
+    * Common tab:
+
+        under Display in favorites menu: check Debug
+
+When starting debugging for first time, watch the terminal openocd is running in for status of correct functioning.   In addition, make sure eclipse has switched to Debug perspective.  You should see program paused at first instruction of Reset_Handler.
+
+When finished debugging, close debug session with red square in toolbar,  Also, in upper left Debug pane, right click toplevel [GDB Hardware Debug] for "Terminate and Remove".   In upper-right corner of eclipse, switch back to C/C++ perspective.
 # using printf
 for stub functions, 
 see https://sites.google.com/site/stm32discovery/open-source-development-with-the-stm32-discovery/getting-newlib-to-work-with-stm32-and-code-sourcery-lite-eabi
