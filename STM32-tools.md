@@ -10,7 +10,8 @@ Performed once first time, or in the rare case of desired eclipse upgrade.
 
 When installing eclipse, also install zylin plugin as described below.
 
-Follow instructions at http://gnuarmeclipse.livius.net/blog/install/
+Using GNU ARM Eclipse plugin eases use of ARM cross compilers with eclipse, follow instructions at http://gnuarmeclipse.livius.net/blog/install/  (eclipse installation is there as well).
+
 generic for all ARM CPU, not just STM32
 # eclipse: project creation
 Performed only when new project is needed.
