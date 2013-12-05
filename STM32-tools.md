@@ -21,7 +21,7 @@ Using GNU ARM Eclipse plugin eases use of ARM cross compilers with eclipse, foll
 # eclipse: project creation
 Performed only when new project is needed.
 
-For a USB device based project, see further below.
+This is bare-bones template example from ST stdperiph library, For a USB device based project, see [[STM32 USB project creation]].
 
     File -> New -> C project:
     ARM cross target application:
@@ -149,4 +149,3 @@ When finished debugging, close debug session with red square in toolbar,  Also, 
 # using printf
 for stub functions, 
 see https://sites.google.com/site/stm32discovery/open-source-development-with-the-stm32-discovery/getting-newlib-to-work-with-stm32-and-code-sourcery-lite-eabi
-# USB project creation, from STM32_USB-FS-Device_Lib_V4.0.0
