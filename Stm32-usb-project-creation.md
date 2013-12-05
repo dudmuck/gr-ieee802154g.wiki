@@ -27,8 +27,10 @@ The `..` directory references your project directory in workspace.
 
 # preprocessor defines (for STM32L1xx):
     STM32L1XX_MD_PLUS           // for stm32l152rct6
+        or
     STM32L1XX_MD                // for stm32l152vbt6
+
     USE_STDPERIPH_DRIVER
 
-* crystal frequency
+# crystal frequency
 ensure ```HSE_VALUE``` matches your crystal, default is 8MHz
