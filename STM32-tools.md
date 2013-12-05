@@ -6,9 +6,7 @@ Obtain from https://launchpad.net/gcc-arm-embedded
 
 Add to your PATH the bin directory of the extracted archive.
 # eclipse: installation
-Performed once first time, or in the rare case of desired eclipse upgrade.
-
-When installing eclipse, also install zylin plugin as described below.
+Performed once first time, or in the rare case of desired eclipse upgrade. (generic for all ARM CPU, not just STM32)
 
 Using GNU ARM Eclipse plugin eases use of ARM cross compilers with eclipse, follow instructions at http://gnuarmeclipse.livius.net/blog/install/  (eclipse installation is there as well).
 
@@ -19,7 +17,7 @@ Using GNU ARM Eclipse plugin eases use of ARM cross compilers with eclipse, foll
 
     > select GDB Hardware Debugging
 
-generic for all ARM CPU, not just STM32
+
 # eclipse: project creation
 Performed only when new project is needed.
 
