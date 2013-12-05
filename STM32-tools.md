@@ -12,6 +12,13 @@ When installing eclipse, also install zylin plugin as described below.
 
 Using GNU ARM Eclipse plugin eases use of ARM cross compilers with eclipse, follow instructions at http://gnuarmeclipse.livius.net/blog/install/  (eclipse installation is there as well).
 
+### install GDB hardware debugging
+* Help -> Install New Software -> work with:
+
+    > http://download.eclipse.org/tools/cdt/releases/kepler
+
+    > select GDB Hardware Debugging
+
 generic for all ARM CPU, not just STM32
 # eclipse: project creation
 Performed only when new project is needed.
