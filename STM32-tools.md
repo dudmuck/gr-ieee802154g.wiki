@@ -109,7 +109,7 @@ If you want to run openocd as regular user, install udev rules.  See ```contrib/
 
 ## OpenOCD use
 ### running openocd (acts as GDB-server)
-Run from eclipse project directory: ```openocd -f openocd/interface/stlink-v2.cfg -f openocd/target/stm32lx_stlink.cfg```
+You can run in the openocd source tree: ```src/openocd -f tcl/interface/stlink-v2.cfg -f tcl/target/stm32lx_stlink.cfg```
 
 Run this from a separate terminal window, so you can watch the operation during first debug session.
 
