@@ -1,0 +1,34 @@
+Guideline for using example projects in STM32_USB-FS-Device_Lib_V4.0.0/
+
+be sure to first have read [[STM32 tools]]
+
+## using example VirtualComport_Loopback:
+* from directory STM32_USB-FS-Device_Lib_V4.0.0/Projects/VirtualComport_Loopback/
+    * copy appropriate source & header files from inc/ and src/ into your own project directory.
+* from STM32_USB-FS-Device_Lib_V4.0.0/Libraries/CMSIS/Device/ST/STM32L1xx/Source/Templates/TrueSTUDIO
+    copy startup_stm32l1xx_?.s depending on flash size (family) of device
+    rename to .S
+
+* from STM32_USB-FS-Device_Lib_V4.0.0/Libraries/STM32_USB-FS-Device_Driver/src/:
+    usb_mem.c
+    usb_regs.c
+    usb_init.c
+    usb_core.c
+    usb_sil.c
+
+# include paths:
+    <parentdir>/STM32_USB-FS-Device_Lib_V4.0.0/Libraries/STM32_USB-FS-Device_Driver/inc/
+    ..
+    <parentdir>/STM32_USB-FS-Device_Lib_V4.0.0/Libraries/CMSIS/Device/ST/STM32L1xx/Include/
+    <parentdir>/STM32_USB-FS-Device_Lib_V4.0.0/Libraries/CMSIS/Include/
+    <parentdir>/STM32_USB-FS-Device_Lib_V4.0.0/Libraries/STM32L1xx_StdPeriph_Driver/inc/
+
+The `..` directory references your project directory in workspace.
+
+* preprocessor defines (for STM32L1xx):
+    STM32L1XX_MD_PLUS           // for stm32l152rct6
+    STM32L1XX_MD                // for stm32l152vbt6
+    USE_STDPERIPH_DRIVER
+
+* crystal frequency
+ensure ```HSE_VALUE``` matches your crystal, default is 8MHz
