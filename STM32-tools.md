@@ -24,6 +24,10 @@ For a USB device based project, see further below.
         toolchain:
             ARM Linux GCC (Sourcery G++ Lite)
 
+Set target processor
+*   C/C++ Build -> Settings -> Target Processor
+    - defaults to Cortex-M4 (yours might be M3)
+
 ## eclipse: adding source files to project
 This section refers to the project template in ST standard peripheral library. for example, that found in <code>STM32L1xx_StdPeriph_Lib_V1.2.0/Project/STM32L1xx_StdPeriph_Templates/</code>
 
@@ -53,17 +57,50 @@ Eclipse by default will  use whatever .c files or .S files are present in the pr
 
 
 ## eclipse: include paths (STM32L example)
+With desired project selected (in Project Explorer on left side), Project -> Properties, or right click project in explorer.
+*   C/C++ Build -> Settings -> click Directories under in C compiler section, then add:
 
-    <periphroot>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/CMSIS/Device/ST/STM32L1xx/Include
-    <periphroot>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/CMSIS/Include
-    ..
-    <periphroot>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/STM32L1xx_StdPeriph_Driver/inc
+    > <periphroot>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/CMSIS/Device/ST/STM32L1xx/Include
 
-periphroot is location where you extracted the ST peripheral library.
+    > <periphroot>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/CMSIS/Include
+
+    > ..
+
+    > <periphroot>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/STM32L1xx_StdPeriph_Driver/inc
+
+```periphroot``` is location where you extracted the ST peripheral library.
 
 The '..' is workspace directory, because CWD of toolchain will be the subdirectory of build configuration name, such as "Debug" or "Release"
+## eclipse: C compiler setup:
+*   C/C++ Build -> Settings -> 
+
+* C preprocessor defined symbols:
+
+    > USE_STDPERIPH_DRIVER
+
+* optimization:
+
+    > -O2 (optional)
+
+    > -ffunction-sections
+
+    > -fdata-sections
+
+## eclipse: C linker setup:
+*   C/C++ Build -> Settings -> 
+
+*   General:
+
+    > Script file (-T): ../STM32_flash.ld
+
+    > Remove unused sections (--gc-sections)
+
+    > C language only: uncheck -nostartfiles, or you get undefined reference to _init from __libc_init_array
+
 # openocd installation
-obtain from https://sourceforge.net/projects/openocd/files/openocd/
+for latest bug fixes, obtain the v0.8.0 release ```git clone git://git.code.sf.net/p/openocd/code openocd-code```
+
+If you want to run openocd as regular user, install udev rules.  See ```contrib/openocd.udev``` in the openocd source tree.
 ## eclipse: zylin plugin installation
 only performed once during eclipse installation
 
@@ -114,7 +151,7 @@ in Project Explorer (left side), right click project -> Properties
 
     > GDB debugger: <code>arm-none-eabi-gdb</code>
 
-    >  GDB command file: <gdb/your_target_name.script>, using script as above described
+    >  GDB command file: ```gdb/your_target_name.script```, using script as above described
 
     > Standard/mi2
 
