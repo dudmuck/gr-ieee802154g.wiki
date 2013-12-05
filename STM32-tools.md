@@ -65,17 +65,17 @@ Eclipse by default will  use whatever .c files or .S files are present in the pr
 With desired project selected (in Project Explorer on left side), Project -> Properties, or right click project in explorer.
 *   C/C++ Build -> Settings -> click Directories under in C compiler section, then add:
 
-    > <periphroot>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/CMSIS/Device/ST/STM32L1xx/Include
+    > \<parentdir>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/CMSIS/Device/ST/STM32L1xx/Include
 
-    > <periphroot>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/CMSIS/Include
+    > \<parentdir>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/CMSIS/Include
 
     > ..
 
-    > <periphroot>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/STM32L1xx_StdPeriph_Driver/inc
+    > \<parentdir>/STM32L1xx_StdPeriph_Lib_V1.2.0/Libraries/STM32L1xx_StdPeriph_Driver/inc
 
-```periphroot``` is location where you extracted the ST peripheral library.
+\<parentdir> is location where you extracted the ST peripheral library.
 
-The '..' is workspace directory, because CWD of toolchain will be the subdirectory of build configuration name, such as "Debug" or "Release"
+The ``..`` is workspace directory, because CWD of toolchain will be the subdirectory of build configuration name, such as "Debug" or "Release"
 ## eclipse: C compiler setup:
 *   C/C++ Build -> Settings -> 
 
