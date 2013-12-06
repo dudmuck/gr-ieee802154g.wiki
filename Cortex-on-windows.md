@@ -1,0 +1,12 @@
+Cortex-M (STM32) on Windows
+
+# OpenOCD installation
+Obtain v0.8.0 from http://www.freddiechopin.info/en/download  (its currently under "OpenOCD dev")
+
+For ST-LINK/v2 driver download, obtain STSW-LINK003 from www.st.com
+
+Additionally, [zadig](https://sourceforge.net/projects/libwdi/files/zadig) is useful for selecting driver to be used.
+* to use zadig:
+    - click Options -> List All Devices
+    - STM32 STLink will show up if plugged in
+    - driver in use will then show, or you can choose to install one
