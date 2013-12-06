@@ -32,6 +32,7 @@ This is bare-bones template example from ST stdperiph library, For a USB device 
 Set target processor
 *   C/C++ Build -> Settings -> Target Processor
     - defaults to Cortex-M4 (yours might be M3)
+    - if your program starts crashing, check again Target Processor type
 
 ## eclipse: adding source files to project
 This section refers to the project template in ST standard peripheral library. for example, that found in <code>STM32L1xx_StdPeriph_Lib_V1.2.0/Project/STM32L1xx_StdPeriph_Templates/</code>
@@ -107,6 +108,7 @@ for latest bug fixes, obtain the v0.8.0 release ```git clone git://git.code.sf.n
 
 If you want to run openocd as regular user, install udev rules.  See ```contrib/openocd.udev``` in the openocd source tree.
 
+if you want to use openocd in windows, look at [[Cortex on Windows]]
 ## OpenOCD use
 ### running openocd (acts as GDB-server)
 You can run in the openocd source tree: ```src/openocd -f tcl/interface/stlink-v2.cfg -f tcl/target/stm32lx_stlink.cfg```
