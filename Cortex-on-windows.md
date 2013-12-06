@@ -4,6 +4,8 @@ These are only windows-specific instructions, see [[STM32 tools]] for full guide
 # OpenOCD installation
 Obtain v0.8.0 from http://www.freddiechopin.info/en/download  (its currently under "OpenOCD dev")
 
+Details are explained at http://hertaville.com/2012/09/16/part-3-debugging-openocd-0-6-0/, although use 0.8.0 for latest bugfixes.
+
 For ST-LINK/v2 driver download, obtain STSW-LINK003 from www.st.com
 
 Additionally, [zadig](https://sourceforge.net/projects/libwdi/files/zadig) is useful for selecting driver to be used.
