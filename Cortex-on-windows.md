@@ -1,7 +1,7 @@
 Cortex-M (STM32) on Windows
 These are only windows-specific instructions, see [[STM32 tools]] for full guidelines.
 # GNU ARM Eclipse on windows
-Windows doesn't come with gnu make, obtain from (gnuwin32)[http://gnuwin32.sourceforge.net/packages/make.htm]
+Windows doesn't come with gnu make, obtain from [gnuwin32](http://gnuwin32.sourceforge.net/packages/make.htm)
 
 # OpenOCD installation
 Obtain v0.8.0 from http://www.freddiechopin.info/en/download  (its currently under "OpenOCD dev")
