@@ -20,7 +20,7 @@ Using GNU ARM Eclipse plugin eases use of ARM cross compilers with eclipse, foll
     > under "CDT Optional Features", select GDB Hardware Debugging
 
 
-# eclipse: project creation
+# eclipse: project creation  --> TODO: this is for old v0.5.5 of GNUARM eclipse <<--
 Performed only when new project is needed.
 
 This is bare-bones template example from ST stdperiph library, For a USB device based project, see [[STM32 USB project creation]].
