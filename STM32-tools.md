@@ -17,7 +17,7 @@ Using GNU ARM Eclipse plugin eases use of ARM cross compilers with eclipse, foll
 
     > click Add button if this site is not already added
 
-    > select GDB Hardware Debugging
+    > under "CDT Optional Features", select GDB Hardware Debugging
 
 
 # eclipse: project creation
