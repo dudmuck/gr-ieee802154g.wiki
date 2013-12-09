@@ -27,14 +27,15 @@ Performed only when new project is needed.
 This is bare-bones template example from ST stdperiph library, For a USB device based project, see [[STM32 USB project creation]].
 
     File -> New -> C project:
-    ARM cross target application:
-        Empty Project
-        toolchain:
-            ARM Linux GCC (Sourcery G++ Lite)
+    Project Type:
+        Executable:
+            empty project
+        Toolchains:
+            Cross ARM GCC
 
 Set target processor
 *   C/C++ Build -> Settings -> Target Processor
-    - defaults to Cortex-M4 (yours might be M3)
+    - STM32L1xx is cortex-m3, STM32F4 is cortex-m4
     - if your program starts crashing, check again Target Processor type
 
 ## eclipse: adding source files to project
