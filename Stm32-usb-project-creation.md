@@ -6,7 +6,7 @@ be sure to first have read [[STM32 tools]]
 * from directory STM32_USB-FS-Device_Lib_V4.0.0/Projects/VirtualComport_Loopback/
     * copy appropriate source & header files from inc/ and src/ into your own project directory.
 * from STM32_USB-FS-Device_Lib_V4.0.0/Libraries/STM32L1xx_StdPeriph_Driver
-    * copy ``src/`` directory into your project directory with name such as ``StdPeriph_src``
+    * ``cp -r src/`` directory into your project directory with name such as ``StdPeriph_src``
 * from STM32_USB-FS-Device_Lib_V4.0.0/Libraries/CMSIS/Device/ST/STM32L1xx/Source/Templates/TrueSTUDIO
     copy startup_stm32l1xx_?.s depending on flash size (family) of device
     rename to .S
