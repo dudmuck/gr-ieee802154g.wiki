@@ -16,6 +16,9 @@ be sure to first have read [[STM32 tools]]
     usb_core.c
     usb_sil.c
 
+* linker script:
+    copy the ``.ld`` file from a ``STM32*-EVAL/`` directory best matching your target device.
+
 # include paths:
     <parentdir>/STM32_USB-FS-Device_Lib_V4.0.0/Libraries/STM32_USB-FS-Device_Driver/inc/
     ..
