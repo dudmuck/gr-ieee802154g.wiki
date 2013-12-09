@@ -25,3 +25,5 @@ The first time you run OpenOCD, windows firewall will likely ask you for permiss
 
 You can run OpenOCD in a command prompt
 ```C:\tmp\openocd-0.8.0-dev-130717143429>bin\openocd-0.8.0-dev-130717143429.exe -f scripts\interface\stlink-v2.cfg -f scripts\target\stm32lx_stlink.cfg```
+
+You may want to enable telnet client in windows http://elinux.org/Configuring_Windows_7_for_OpenOCD, for to reset target ``reset init`` or ``reset halt``
