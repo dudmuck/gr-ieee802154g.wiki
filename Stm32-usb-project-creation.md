@@ -45,5 +45,7 @@ In ``platform_config.h``:
 
     In the includes section, create a USE_ ifdef for your board in the appropriate processor family section.
 
+    depending on whether your board uses DP+ pullup internally or externally, you need to make sure the appropriate preprocessor directives are set for USB_CONNECT/DISCONNECT defines.
+
 # crystal frequency
 ensure ```HSE_VALUE``` matches your crystal, default is 8MHz
