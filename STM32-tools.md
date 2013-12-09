@@ -84,7 +84,7 @@ The ``..`` is workspace directory, because CWD of toolchain will be the subdirec
 ## eclipse: C compiler setup:
 *   C/C++ Build -> Settings -> 
 
-* C preprocessor defined symbols:
+* C preprocessor defined symbols, under Cross ARM C Compiler:
 
     > USE_STDPERIPH_DRIVER
 
