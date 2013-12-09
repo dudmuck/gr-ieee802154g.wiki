@@ -17,6 +17,7 @@ be sure to first have read [[STM32 tools]]
     usb_sil.c
 
 * linker script:
+
     copy the ``.ld`` file from a ``STM32*-EVAL/`` directory best matching your target device.
 
 # include paths:
