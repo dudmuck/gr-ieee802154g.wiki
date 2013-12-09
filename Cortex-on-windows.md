@@ -19,3 +19,9 @@ Additionally, [zadig](https://sourceforge.net/projects/libwdi/files/zadig) is us
     - click Options -> List All Devices
     - STM32 STLink will show up if plugged in
     - driver in use will then show, or you can choose to install one
+
+# OpenOCD use
+The first time you run OpenOCD, windows firewall will likely ask you for permission.
+
+You can run OpenOCD in a command prompt
+```C:\tmp\openocd-0.8.0-dev-130717143429>bin\openocd-0.8.0-dev-130717143429.exe -f scripts\interface\stlink-v2.cfg -f scripts\target\stm32lx_stlink.cfg```
