@@ -116,10 +116,21 @@ If you want to run openocd as regular user, install udev rules.  See ```contrib/
 
 if you want to use openocd in windows, look at [[Cortex on Windows]]
 ## OpenOCD use
-### running openocd (acts as GDB-server)
+### running OpenOCD (acts as GDB-server)
 You can run in the openocd source tree: ```src/openocd -f tcl/interface/stlink-v2.cfg -f tcl/target/stm32lx_stlink.cfg```
 
 Run this from a separate terminal window, so you can watch the operation during first debug session.
+
+### running OpenOCD from eclipse
+Once you are satisfied OpenOCD is functioning correctly, you make choose to start it from eclipse, rather than having a separate terminal window open
+
+Run -> External Tools -> External Tools Configurations...
+    Location:
+        browse to the openocd exe file
+    Arguements:
+        those you use when running it from terminal, such as ```-f scripts\interface\stlink-v2.cfg -f scripts\target\stm32lx_stlink.cfg```
+    You can then start openocd from the eclipse toolbar.
+
 
 ## eclipse: debugging using openocd
 Creation of Debug Configuration
