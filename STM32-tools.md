@@ -137,6 +137,7 @@ Run -> External Tools -> External Tools Configurations...
 
 ## eclipse: debugging using openocd
 Creation of Debug Configuration
+**This must be done once for every project**
 * Run -> Debug Configurations, or click down arrow on bug icon in eclipse toolbar
 
     highlight "GDB Hardware Debugging" on left side
