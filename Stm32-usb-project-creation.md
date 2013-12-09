@@ -36,5 +36,8 @@ The `..` directory references your project directory in workspace.
 
     USE_STDPERIPH_DRIVER
 
+# board support
+In ``platform_config.h``, comment out ``#define (USE_STM32303C_EVAL)`` if thats not your board
+
 # crystal frequency
 ensure ```HSE_VALUE``` matches your crystal, default is 8MHz
