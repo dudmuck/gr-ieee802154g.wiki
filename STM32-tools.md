@@ -4,7 +4,7 @@ Performed once first time, or when desired to upgrade compiler
 
 Obtain from https://launchpad.net/gcc-arm-embedded
 
-Do not set path to toolchain, this path is set in project creation in GNU ARM eclipse.
+Do not set system PATH (environment variable) to toolchain, this path is set in project creation in GNU ARM eclipse.
 
 # eclipse: installation
 Performed once first time, or in the rare case of desired eclipse upgrade. (generic for all ARM CPU, not just STM32)
