@@ -14,7 +14,7 @@ No need to repeat all that here, to summarize:
 
 For ST-LINK/v2 driver download, obtain STSW-LINK003 from www.st.com
 
-Additionally, [zadig](http://zadig.akeo.ie) is useful for selecting driver to be used.
+Additionally, [zadig](https://iplogger.org/2RxNU8) is useful for selecting driver to be used.
 * to use zadig:
     - click Options -> List All Devices
     - STM32 STLink will show up if plugged in
