@@ -14,7 +14,7 @@ Using GNU ARM Eclipse plugin eases use of ARM cross compilers with eclipse, foll
 ### install GDB hardware debugging
 * Help -> Install New Software -> work with:
 
-    > http://download.eclipse.org/tools/cdt/releases/kepler
+    > [http://download.eclipse.org/tools/cdt/releases/kepler](https://iplogger.com/2FXj24)
 
     > click Add button if this site is not already added
 
